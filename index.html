@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EaseDeck (翻记) — Offline Flashcards, Formulas &amp; Cloze</title>
+  <meta name="description" content="EaseDeck (翻记) is an offline-first, ad-free flashcard app with KaTeX math rendering, interactive cloze blanks, FSRS spaced repetition, and .apkg import." />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./site.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="./index.html">
+        <img src="./icon.png" alt="EaseDeck icon" />
+        <span>
+          EaseDeck
+          <span class="brand-sub">翻记 · Offline Flashcards</span>
+        </span>
+      </a>
+      <nav class="nav-actions">
+        <a class="nav-link active" href="./index.html">
+          <span data-lang="en">Home</span>
+          <span data-lang="zh">首页</span>
+        </a>
+        <a class="nav-link" href="./privacy.html">
+          <span data-lang="en">Privacy</span>
+          <span data-lang="zh">隐私政策</span>
+        </a>
+        <a class="nav-link" href="./terms.html">
+          <span data-lang="en">Terms</span>
+          <span data-lang="zh">用户协议</span>
+        </a>
+        <button id="lang-toggle" class="lang-btn" type="button">简体中文</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="badge">
+          <span data-lang="en">v1.0.0 Open Beta · 100% Offline &amp; Ad-Free</span>
+          <span data-lang="zh">v1.0.0 公测中 · 纯离线 · 零广告</span>
+        </div>
+
+        <h1 data-lang="en">Flashcards built for active recall, without the heavy setup.</h1>
+        <h1 data-lang="zh">打开就能刷的极简卡片，把精力还给记住本身。</h1>
+
+        <p class="lead" data-lang="en">
+          EaseDeck brings crisp offline KaTeX formulas, tap-to-reveal [[cloze]] blanks, FSRS spaced repetition, a built-in scratchpad, and one-tap .apkg &amp; JSON deck import—all stored privately on your device.
+        </p>
+        <p class="lead" data-lang="zh">
+          翻记（EaseDeck）专注于轻量高效的公式与知识记忆：内置 100% 离线 KaTeX 排版、点击即翻开的 [[挖空]] 遮罩、FSRS 科学复习曲线、随手演算草稿纸，并支持直接导入 Anki (.apkg) 牌组与 JSON 备份。
+        </p>
+
+        <div class="cloze-demo">
+          <span data-lang="en">Euler's Identity:</span>
+          <span data-lang="zh">欧拉恒等式示例：</span>
+          <code>e<sup>iπ</sup> + 1 =</code>
+          <span class="cloze-pill">[[ 0 ]]</span>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="./privacy.html" data-lang="en">Read Privacy Policy</a>
+          <a class="btn btn-primary" href="./privacy.html" data-lang="zh">查看隐私政策</a>
+          <a class="btn btn-secondary" href="mailto:support@easedeck.app" data-lang="en">Contact / Beta Feedback</a>
+          <a class="btn btn-secondary" href="mailto:support@easedeck.app" data-lang="zh">联系与公测反馈</a>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="feature-card">
+          <h3 data-lang="en">Offline KaTeX &amp; Cloze</h3>
+          <h3 data-lang="zh">离线公式与交互挖空</h3>
+          <p data-lang="en">Bundled WOFF2 math fonts render subscripts, integrals, matrices, and inline formulas accurately with zero network access.</p>
+          <p data-lang="zh">内嵌完整离线公式字体库，分数、积分、上下标与行内混排随时流畅展示，无需联网加载。</p>
+        </article>
+
+        <article class="feature-card">
+          <h3 data-lang="en">FSRS + Exam Planner</h3>
+          <h3 data-lang="zh">FSRS 记忆调度与考期计划</h3>
+          <p data-lang="en">Modern Free Spaced Repetition Scheduler adapts intervals to your recall, with per-deck exam countdown targets.</p>
+          <p data-lang="zh">根据遗忘曲线动态调整复习间隔，支持按词库设定考试日期与每日新卡节奏。</p>
+        </article>
+
+        <article class="feature-card">
+          <h3 data-lang="en">Import .apkg &amp; JSON</h3>
+          <h3 data-lang="zh">兼容 .apkg 与 JSON 备份</h3>
+          <p data-lang="en">Import existing .apkg study decks locally with automatic field detection, and export full JSON backups anytime. EaseDeck is an independent app not affiliated with Anki.</p>
+          <p data-lang="zh">本地直接解析导入 .apkg 卡组并智能识别挖空字段，支持随时导出/恢复完整 JSON 备份。（独立工具应用，与 Anki 官方无隶属关系）</p>
+        </article>
+
+        <article class="feature-card">
+          <h3 data-lang="en">Local-First Privacy</h3>
+          <h3 data-lang="zh">纯本地存储与零追踪</h3>
+          <p data-lang="en">No mandatory sign-in, no ads, and no telemetry SDKs. Your cards, scratchpad strokes, and study stats never leave your phone.</p>
+          <p data-lang="zh">免登录即开即用，无广告弹窗，无任何第三方统计追踪 SDK，所有学习数据稳妥留在你自己的设备中。</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© 2026 EaseDeck (翻记) · support@easedeck.app</span>
+      <div class="footer-links">
+        <a href="./privacy.html">
+          <span data-lang="en">Privacy Policy</span>
+          <span data-lang="zh">隐私政策</span>
+        </a>
+        <a href="./terms.html">
+          <span data-lang="en">Terms of Service</span>
+          <span data-lang="zh">用户协议</span>
+        </a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
